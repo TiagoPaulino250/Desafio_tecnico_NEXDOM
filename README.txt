@@ -1,4 +1,4 @@
-No exercício 2 da parte1_logica não foi possível definir a seguinte regra:
+No DESAFIO 1.2 da parte1_logica_1 não foi possível definir a seguinte regra:
 	3. Plano do beneficiario deve cobrir o procedimento
 	
 Motivo: não há uma ligação entre as tabelas de procedimento e plano, tornando inviável identificar qual procedimento é coberto por cada plano.
